@@ -1,87 +1,223 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8">
-  <title>Privacy Policy - Simple AAC Sri Lanka</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple AAC Sri Lanka — App Overview &amp; Privacy Policy</title>
+  <meta name="description" content="Simple AAC is a lightweight, offline-first Augmentative and Alternative Communication (AAC) Android app supporting Sinhala, Tamil, and English for children, families, teachers, and speech and language therapists.">
+  <link rel="icon" type="image/png" href="logo-120.png">
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --surface: #ffffff;
+      --text: #182437;
+      --muted: #54647b;
+      --primary: #0277bd;
+      --primary-soft: #e7f0fc;
+      --border: #dce4f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141920;
+        --surface: #1d242d;
+        --text: #edf3f8;
+        --muted: #b3c0d0;
+        --primary: #7ec8f2;
+        --primary-soft: #14394b;
+        --border: #2c3746;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container { max-width: 900px; margin: 0 auto; padding: 24px 18px 48px; }
+    header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 14px; padding-bottom: 18px; border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand img { width: 54px; height: 54px; border-radius: 14px; }
+    .brand h1 { margin: 0; font-size: 1.4rem; line-height: 1.2; }
+    .brand p { margin: 2px 0 0; font-size: 0.9rem; color: var(--muted); }
+    nav { display: flex; flex-wrap: wrap; gap: 14px; }
+    nav a { color: var(--primary); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+    nav a:hover { text-decoration: underline; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 24px; margin-top: 20px;
+    }
+    .badge {
+      display: inline-block; background: var(--primary-soft); color: var(--primary);
+      padding: 4px 12px; border-radius: 999px; font-size: 0.82rem; font-weight: 700; margin-bottom: 10px;
+    }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px; margin-top: 16px;
+    }
+    .feature {
+      background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px;
+    }
+    .feature h3 { margin: 0 0 6px; font-size: 1rem; }
+    .feature p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .btn-primary {
+      display: inline-block; background: var(--primary); color: #ffffff;
+      padding: 11px 18px; border-radius: 10px; text-decoration: none; font-weight: 700; margin-top: 12px;
+    }
+    @media (prefers-color-scheme: dark) {
+      .btn-primary { color: #103348; }
+    }
+    h2 { margin-top: 24px; font-size: 1.25rem; }
+    h3 { font-size: 1.05rem; margin-top: 18px; }
+    .muted { color: var(--muted); font-size: 0.92rem; }
+    footer {
+      margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      font-size: 0.9rem; color: var(--muted);
+    }
+    footer a { color: var(--primary); text-decoration: none; }
+  </style>
 </head>
 <body>
-  <h1>Privacy Policy</h1>
-  <p><strong>App name:</strong> Simple AAC Sri Lanka</p>
-  <p><strong>Developer:</strong> Yasas Pasindu Fernando</p>
-  <p><strong>Contact:</strong> yasaspasindufernando@gmail.com</p>
-  <p><strong>Last updated:</strong> 10 June 2026</p>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="logo-120.png" alt="Simple AAC logo" width="54" height="54">
+        <div>
+          <h1>Simple AAC</h1>
+          <p>Simple AAC Sri Lanka · Multilingual Offline Communication</p>
+        </div>
+      </div>
+      <nav aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </header>
 
-  <h2>Overview</h2>
-  <p>
-    Simple AAC Sri Lanka is a supportive communication app for caregivers and families.
-    The app helps users create and use AAC communication cards with text, images,
-    recorded voice, and labels in English, Sinhala, and Tamil.
-  </p>
+    <main>
+      <section class="card" aria-labelledby="overview-heading">
+        <span class="badge">Sinhala · Tamil · English · Offline-First</span>
+        <h2 id="overview-heading" style="margin-top:4px;">Application Overview</h2>
+        <p>
+          <strong>Simple AAC</strong> (Simple AAC Sri Lanka) is a supportive Augmentative and Alternative
+          Communication (AAC) Android application designed for children and individuals with communication
+          difficulties, alongside their parents, caregivers, teachers, and speech and language therapists.
+        </p>
+        <div class="grid">
+          <div class="feature">
+            <h3>Trilingual Picture Cards</h3>
+            <p>Create and customise communication cards in English, Sinhala, and Tamil with offline text-to-speech and caregiver-recorded voice clips.</p>
+          </div>
+          <div class="feature">
+            <h3>Offline-First Core</h3>
+            <p>Communication boards, starter vocabulary packs, local photos, GIFs, and voice clips work on the device without an internet connection or account.</p>
+          </div>
+          <div class="feature">
+            <h3>Caregiver Controls</h3>
+            <p>Optional Caregiver Lock (device biometrics or PIN), Pin Mode for child use, and local or nearby card sharing.</p>
+          </div>
+          <div class="feature">
+            <h3>Optional Google Drive Backup (Upcoming)</h3>
+            <p><em>Upcoming / preview feature:</em> Opt-in personal backup and restore using your own Google Drive private app folder (<code>appDataFolder</code>).</p>
+          </div>
+        </div>
+        <a class="btn-primary" href="https://play.google.com/store/apps/details?id=lk.yasas.simpleaac" rel="noopener noreferrer">
+          Get Simple AAC on Google Play
+        </a>
+      </section>
 
-  <h2>Medical disclaimer</h2>
-  <p>
-    This app is a communication support tool only. It is not a medical device and
-    does not diagnose, treat, monitor, or replace professional medical advice.
-  </p>
+      <section class="card" id="privacy-policy" aria-labelledby="privacy-heading">
+        <h2 id="privacy-heading" style="margin-top:0;">Privacy Policy</h2>
+        <p class="muted">
+          <strong>App name:</strong> Simple AAC (Simple AAC Sri Lanka) ·
+          <strong>Developer:</strong> Yasas Pasindu Fernando ·
+          <strong>Contact:</strong> <a href="mailto:yasaspasindufernando@gmail.com">yasaspasindufernando@gmail.com</a> ·
+          <strong>Last updated:</strong> 5 December 2026
+        </p>
+        <p class="muted">
+          Dedicated policy page: <a href="privacy.html">https://yasaspasindufernando.github.io/simple-aac-sri-lanka-privacy/privacy.html</a>
+        </p>
 
-  <h2>Data collection</h2>
-  <p>
-    We do not collect, upload, sell, or share personal data. The app does not use
-    advertising, analytics, user accounts, login systems, or cloud sync.
-  </p>
+        <h3>1. Currently Released Version vs. Upcoming Features</h3>
+        <p>
+          The currently published Google Play release (<code>lk.yasas.simpleaac</code>, v1.1.6) operates
+          offline on your device without user accounts, login systems, advertising, analytics, or cloud sync.
+          Optional personal Google Drive backup and restore is currently in development / testing for an upcoming release.
+        </p>
 
-  <h2>Data stored on the device</h2>
-  <p>
-    The app may store AAC cards, selected images, recorded audio, labels, settings,
-    and backup files locally on the user's device. This data is used only for app
-    functionality.
-  </p>
+        <h3>2. Medical Disclaimer</h3>
+        <p>
+          Simple AAC is a communication support tool only. It is not a medical device and does not
+          diagnose, treat, cure, monitor, or replace professional medical or speech-language therapy advice.
+        </p>
 
-  <h2>Camera, photos, and microphone</h2>
-  <p>
-    Camera and photo/gallery access are used only when caregivers choose images for
-    custom AAC cards. Microphone access is used only when caregivers record voice
-    for custom AAC cards. These images and recordings stay on the device and are not
-    uploaded automatically.
-  </p>
+        <h3>3. Data Stored on the Device</h3>
+        <p>
+          The app stores AAC cards, selected images, GIFs, recorded voice clips, labels, appearance settings,
+          and local backup files on your device solely to provide app functionality.
+        </p>
 
-  <h2>Backup and sharing</h2>
-  <p>
-    If users create a backup or share a backup file, the file is created locally.
-    The user chooses where to save or send it. The app does not automatically share
-    backup files with the developer or any third party.
-  </p>
+        <h3>4. Camera, Photos, and Microphone</h3>
+        <p>
+          Camera and photo/gallery access are used only when caregivers choose images for custom AAC cards.
+          Microphone access is used only when caregivers record voice clips for custom AAC cards. This media
+          stays on the device unless the caregiver explicitly exports, shares, or backs it up.
+        </p>
 
-  <h2>Children's privacy</h2>
-  <p>
-    This app may be used by caregivers to support children with communication
-    difficulties. The app does not knowingly collect personal information from
-    children. Any photos, voice recordings, or card data added by caregivers remain
-    on the device unless the caregiver manually exports or shares them.
-  </p>
+        <h3>5. Optional Google Account Authorization (Upcoming Drive Feature)</h3>
+        <ul>
+          <li>Connecting a Google account is strictly optional and only initiated by a caregiver. Core AAC features work offline without any Google account.</li>
+          <li>The app requests only the minimal <code>https://www.googleapis.com/auth/drive.appdata</code> scope and cannot view, edit, or delete your general Google Drive files or folders.</li>
+          <li>Simple AAC never asks for your Gmail password and never uploads OAuth tokens or security PINs to any developer server.</li>
+        </ul>
 
-  <h2>Internet access</h2>
-  <p>
-    The app is designed to work offline. Internet permission may be present due to
-    app framework or font-related dependencies, but the app does not use internet
-    access to collect or upload user data.
-  </p>
+        <h3>6. Personal Cloud Backup (Google Drive <code>appDataFolder</code>)</h3>
+        <ul>
+          <li>Backups are stored exclusively in the user's own Google Drive private application data folder (<code>appDataFolder</code>). No developer-owned backup server exists.</li>
+          <li>Backups may include communication cards, categories, images, GIFs, voice recordings, and supported appearance preferences. Security PINs, Caregiver Lock settings, and OAuth tokens are excluded.</li>
+          <li>Backups are transferred directly over HTTPS and protected by your Google account, but are <strong>not</strong> independently client-side password-encrypted in the current implementation.</li>
+          <li><strong>Retention:</strong> Up to the latest 2 verified backups are retained in <code>appDataFolder</code>; older backups beyond 2 are pruned only after a new backup is uploaded and verified remotely.</li>
+        </ul>
 
-  <h2>Data deletion</h2>
-  <p>
-    Users can delete cards and related content inside the app. Users can also remove
-    all locally stored app data by clearing app storage or uninstalling the app.
-  </p>
+        <h3>7. Google API Services User Data Policy (Limited Use)</h3>
+        <p>
+          Simple AAC's use and transfer to any other app of information received from Google APIs adheres to the
+          <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+          including the Limited Use requirements. Data accessed via <code>drive.appdata</code> is used solely
+          for user-initiated backup and restore, and is never used for advertising, sold, or used to train AI/ML models.
+        </p>
 
-  <h2>Changes to this policy</h2>
-  <p>
-    This privacy policy may be updated when the app changes. Updates will be posted
-    on this page.
-  </p>
+        <h3>8. Children's Privacy &amp; Caregiver Responsibility</h3>
+        <p>
+          Caregivers may add a child's photographs or voice recordings to custom cards. The app does not
+          knowingly collect personal information from children for developer use. Caregivers are responsible
+          for managing local media, optional Caregiver Lock protection, and any optional sharing or cloud backup.
+        </p>
 
-  <h2>Contact</h2>
-  <p>
-    For privacy-related questions, contact: yasaspasindufernando@gmail.com
-  </p>
+        <h3>9. Data Control &amp; Deletion</h3>
+        <ul>
+          <li><strong>Disconnect Google Account:</strong> Disconnecting inside the Google Drive Backup page revokes the app's local link and stops further cloud access, but does <strong>not</strong> automatically delete backups already stored in your Google Drive <code>appDataFolder</code>.</li>
+          <li><strong>Delete Cloud Backups:</strong> Open Google Drive on the web &rarr; <em>Settings &rarr; Manage apps &rarr; Simple AAC &rarr; Options &rarr; Delete hidden app data</em>, or revoke access at <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">myaccount.google.com/permissions</a>.</li>
+          <li><strong>Delete Local Data:</strong> Delete cards in Edit Mode / Recycle Bin, or clear app storage / uninstall the app in Android Settings.</li>
+        </ul>
+
+        <h3>10. Contact</h3>
+        <p>
+          For privacy-related questions or assistance, contact:
+          <a href="mailto:yasaspasindufernando@gmail.com">yasaspasindufernando@gmail.com</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <div>Developer: Yasas Pasindu Fernando · <a href="mailto:yasaspasindufernando@gmail.com">yasaspasindufernando@gmail.com</a></div>
+      <div><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></div>
+    </footer>
+  </div>
 </body>
 </html>
